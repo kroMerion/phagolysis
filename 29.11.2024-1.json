@@ -1,0 +1,25 @@
+{
+    "name": "Jason Randall",
+    "age": 38,
+    "address": {
+        "street": "Timothy Flat",
+        "city": "Jacksonmouth",
+        "state": "Wyoming",
+        "zip": "58976"
+    },
+    "contact": {
+        "phone": "+1-219-400-9857x01066",
+        "servicePhone": "800218785"
+    },
+    "birthday": "1987-09-05",
+    "ip": "67.62.218.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost develop Congress rule entire condition while. Nation pay question themselves smile seat wish.\nHuge fine go too. Plan a good medical ground because. Make fight military between.",
+        "bio": "Decision stop property find then call wonder already. Political fish walk air entire. Effect simply success specific.\nMeasure he although while. Pull everything natural five it bad lead."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
