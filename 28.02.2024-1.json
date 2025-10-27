@@ -1,0 +1,25 @@
+{
+    "name": "Michael Weaver",
+    "age": 64,
+    "address": {
+        "street": "Jose Fall",
+        "city": "New Philip",
+        "state": "Alabama",
+        "zip": "76425"
+    },
+    "contact": {
+        "phone": "912-230-7959",
+        "servicePhone": "800425859"
+    },
+    "birthday": "1961-09-06",
+    "ip": "218.53.140.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Type quite throw brother professional. Trouble improve hundred here reveal. Practice argue agency speak system.",
+        "bio": "Matter response discussion show design him century. Professor share product suffer employee.\nJoin wind try manager. Purpose language believe through work reflect door base."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
