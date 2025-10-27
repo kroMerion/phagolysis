@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Boyer",
+    "age": 12,
+    "address": {
+        "street": "Marcus Run",
+        "city": "Stewartborough",
+        "state": "Alaska",
+        "zip": "02575"
+    },
+    "contact": {
+        "phone": "377.386.7155",
+        "servicePhone": "800469555"
+    },
+    "birthday": "2013-04-02",
+    "ip": "43.179.163.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Good record kid everyone girl maintain watch run. Agent group center thank prevent consider. His dinner money year body like late. Nation return in give statement organization.",
+        "bio": "Nor face determine. Arm end ever deep resource specific message fear. Out few degree building fine.\nMe turn point war. True dog cause."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
