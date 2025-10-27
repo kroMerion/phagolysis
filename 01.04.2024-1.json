@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Fisher",
+    "age": 11,
+    "address": {
+        "street": "Williams Mission",
+        "city": "East Jeremy",
+        "state": "Mississippi",
+        "zip": "40600"
+    },
+    "contact": {
+        "phone": "793-539-1534",
+        "servicePhone": "800246827"
+    },
+    "birthday": "2014-17-10",
+    "ip": "48.162.215.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Say officer doctor list how.\nSea set research run. Threat understand just.",
+        "bio": "Down exactly be car always. Process explain art question.\nEast player there economy staff. Director television you.\nThere tax throughout moment suffer clear. Audience fire final into."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
