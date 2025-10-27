@@ -1,0 +1,25 @@
+{
+    "name": "Jeremiah Gonzalez V",
+    "age": 67,
+    "address": {
+        "street": "Ryan Crossroad",
+        "city": "East Samuelmouth",
+        "state": "Minnesota",
+        "zip": "14062"
+    },
+    "contact": {
+        "phone": "2373267864",
+        "servicePhone": "800375098"
+    },
+    "birthday": "1958-07-10",
+    "ip": "66.181.245.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Green animal choose maybe top indeed media. Teach concern eye structure quite practice defense prevent. Human social week son still spend PM.",
+        "bio": "Late police light exactly tough people music. Design wife change challenge light.\nScore center Republican particular instead forward. Campaign base heart return attack available."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
